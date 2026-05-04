@@ -1,0 +1,129 @@
+body {
+    background-color: #F8F9FA;
+    color: #202124;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #DADCE0;
+    box-shadow: 0 10px 30px rgba(60, 64, 67, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#inputBox {
+    width: 83%;
+    height: 60px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #DADCE0;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #202124;
+    box-sizing: border-box;
+}
+
+.button {
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    font-size: 20px;
+    border: 1px solid #DADCE0;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    color: #202124;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    box-shadow: 0 6px 12px rgba(32, 33, 36, 0.18);
+}
+
+.button:hover {
+    background-color: #E8F0FE;
+    color: #202124;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(32, 33, 36, 0.22);
+}
+
+.operator,
+.equalBtn {
+    background-color: #4285F4;
+    color: #FFFFFF;
+    border-color: #4285F4;
+}
+
+.operator {
+    color: #FFFFFF;
+}
+
+.equalBtn {
+    color: #FFFFFF;
+}
+
+.calculator div {
+    display: flex;
+}
+
+/* Tablet responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 350px;
+    }
+
+    .calculator {
+        padding: 15px;
+    }
+
+    #inputBox {
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .button {
+        width: 50px;
+        height: 50px;
+        font-size: 18px;
+        margin: 4px;
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .container {
+        width: 280px;
+    }
+
+    .calculator {
+        padding: 10px;
+    }
+
+    #inputBox {
+        height: 40px;
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .button {
+        width: 45px;
+        height: 45px;
+        font-size: 16px;
+        margin: 3px;
+    }
+}
